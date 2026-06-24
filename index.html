@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Gallery</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f4f4f4;
+        }
+        #image {
+            width: 600px;
+            height: 400px;
+            margin: 20px auto;
+            border: 5px solid #333;
+            background-color: #ddd;
+            background-size: cover;
+            background-position: center;
+            color: white;
+            font-size: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+        }
+        .preview {
+            width: 150px;
+            margin: 10px;
+            cursor: pointer;
+            border: 3px solid #ddd;
+            transition: transform 0.3s;
+        }
+        .preview:hover {
+            transform: scale(1.1);
+            border-color: #333;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Interactive Photo Gallery</h1>
+    
+    <div id="image">
+        Hover over an image below to display here.
+    </div>
+
+    <h2>Preview Images</h2>
+    
+    <img class="preview" 
+         src="https://picsum.photos/id/20/400/300" 
+         alt="Styling with a Bandana"
+         onmouseover="upDate(this)" 
+         onmouseout="unDo()">
+
+    <img class="preview" 
+         src="https://picsum.photos/id/1015/400/300" 
+         alt="Beautiful Landscape"
+         onmouseover="upDate(this)" 
+         onmouseout="unDo()">
+
+    <img class="preview" 
+         src="https://picsum.photos/id/237/400/300" 
+         alt="Cute Dog"
+         onmouseover="upDate(this)" 
+         onmouseout="unDo()">
+
+    <img class="preview" 
+         src="https://picsum.photos/id/180/400/300" 
+         alt="Mountain View"
+         onmouseover="upDate(this)" 
+         onmouseout="unDo()">
+
+    <script src="gallery.js"></script>
+</body>
+</html>
